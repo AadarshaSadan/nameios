@@ -1,0 +1,6 @@
+framework module Pods_WebPg {
+  umbrella header "Pods-WebPg-umbrella.h"
+
+  export *
+  module * { export * }
+}

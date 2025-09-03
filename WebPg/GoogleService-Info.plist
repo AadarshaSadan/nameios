@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>203266537114-6qo6n8amft0uder6rbuc0sikdt1eaj60.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.203266537114-6qo6n8amft0uder6rbuc0sikdt1eaj60</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>203266537114-a4uc32u6nbet6ivkp1akkapml0mmed6v.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyAvUX9-HVyG3chzmTy-xveNXq9ycXXpPJE</string>
+	<key>GCM_SENDER_ID</key>
+	<string>203266537114</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.Aavishkar.name</string>
+	<key>PROJECT_ID</key>
+	<string>nameonline-af01c</string>
+	<key>STORAGE_BUCKET</key>
+	<string>nameonline-af01c.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:203266537114:ios:a0ae2556d9af04e61a9123</string>
+	<key>DATABASE_URL</key>
+	<string>https://nameonline-af01c.firebaseio.com</string>
+</dict>
+</plist>
